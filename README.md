@@ -16,6 +16,8 @@ O sistema tem como propósito controlar e gerenciar a execução de ordens de se
 
 ## 2. Diagrama Conceitual
 
+## 2. Diagrama Conceitual
+
 ```mermaid
 erDiagram
     CLIENTE ||--o{ VEICULO : possui
@@ -24,7 +26,53 @@ erDiagram
     EQUIPE }o--o{ MECANICO : compoe
     ORDEM_SERVICO }o--o{ SERVICO : inclui
     ORDEM_SERVICO }o--o{ PECA : utiliza
-...
+
+    CLIENTE {
+        int id_cliente
+        string nome
+        string documento
+        string telefone
+        string endereco
+    }
+    VEICULO {
+        int id_veiculo
+        string placa
+        string marca
+        string modelo
+        int ano
+    }
+    EQUIPE {
+        int id_equipe
+        string nome_equipe
+    }
+    MECANICO {
+        int id_mecanico
+        string codigo
+        string nome
+        string endereco
+        string especialidade
+    }
+    ORDEM_SERVICO {
+        int id_os
+        string numero_os
+        date data_emissao
+        decimal valor_total
+        string status
+        date data_entrega
+        date data_conclusao
+    }
+    SERVICO {
+        int id_servico
+        string descricao
+        decimal valor_mao_de_obra
+    }
+    PECA {
+        int id_peca
+        string codigo_peca
+        string descricao
+        decimal valor_unitario
+    }
+```
 
 ## 3. Entidades e Atributos
 
