@@ -1,4 +1,5 @@
-# Esquema Conceitual de Banco de Dados — Oficina Mecânica
+## Construindo um Esquema Conceitual para Banco De dados.
+# Desafio da formação **Formação SQL Database Specialist**
 
 Projeto desenvolvido para o desafio **Construindo um Esquema Conceitual para Banco de Dados** (DIO), com o objetivo de elaborar do zero um esquema conceitual a partir da narrativa de gerenciamento e execução de ordens de serviço (OS) em uma oficina mecânica.
 
